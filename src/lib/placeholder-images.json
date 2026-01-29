@@ -1,0 +1,10 @@
+{
+  "placeholderImages": [
+    {
+      "id": "hero-background",
+      "description": "Modern tech gradient background with abstract patterns",
+      "imageUrl": "https://images.unsplash.com/photo-1579546929662-711aa33e6b14?w=1920&h=1080&fit=crop&crop=entropy&cs=tinysrgb&q=80",
+      "imageHint": "modern tech gradient"
+    }
+  ]
+}
